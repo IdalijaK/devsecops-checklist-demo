@@ -7,7 +7,7 @@
         "audit:gate": "npm audit --audit-level=high"
     },
     "devDependencies": {
-        "@playwright/test": "^1.65.1",
+        "@playwright/test": "^1.65.2",
         "@types/node": "^26.6.6",
         "vitest": "^4.1.11"
     }
